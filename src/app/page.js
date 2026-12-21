@@ -16,9 +16,9 @@ import { plain, rich } from '@/lib/rich';
 export const metadata = buildMetadata(meta.home);
 
 const faq = [
-  { q: 'Is it really no contract?', a: 'Yes. You choose 3, 6 or 12 months and pay for that term. There is no 18 or 24 month agreement. The [prices](/pricing/) show each term and screen count.' },
-  { q: 'Do I need a new box?', a: 'Usually no. The telly, stick, phone or computer you own runs a player app. The [device list](/devices/) names the ones we have guides for.' },
-  { q: 'What if I get stuck on a step?', a: 'Message us on WhatsApp with the device and the step. A person replies, and the [help page](/support/) covers the usual faults first.' },
+  { q: 'Is it really no contract?', a: 'Yes. You choose 3, 6 or 12 months and pay for that term. There is no 18 or 24 month agreement. The [IPTV price list](/pricing/) shows each term and screen count.' },
+  { q: 'Do I need a new box?', a: 'Usually no. The telly, stick, phone or computer you own runs a player app. The [IPTV device list](/devices/) names the ones we have guides for.' },
+  { q: 'What if I get stuck on a step?', a: 'Message us on WhatsApp with the device and the step. A person replies, and the fix table for [IPTV not working](/support/) covers the usual faults first.' },
   { q: 'Can I test before I commit?', a: 'Yes. Ask for a [trial run](/free-trial/) and try it on your own telly, ideally on a busy evening.' },
 ];
 const HERO_SIZES = '(max-width: 900px) 92vw, 560px';
@@ -59,12 +59,12 @@ export default function Home() {
       </section>
 
       <Section id="device">
-        <SectionHead kicker="Setup wizard" title="What is under your telly?" intro="Your telly already has the hard part built in. Choose the device and see the three steps, the kind of login and the usual time. The [full setup hub](/setup/) has a guide for each one." />
+        <SectionHead kicker="Setup wizard" title="What is under your telly?" intro="Your telly already has the hard part built in. Choose the device and see the three steps, the kind of login and the usual time. The [full IPTV setup hub](/setup/) has a guide for each one." />
         <Wizard idPrefix="home" />
       </Section>
 
       <Section alt>
-        <SectionHead kicker="Prices" title="Pick the term, not a contract" intro="Start with 3 months for $35 on one screen, or take 12 months and pay $5.75 a month. Every term has the same lineup, and a [free trial](/free-trial/) is there if you want to test first." />
+        <SectionHead kicker="Prices" title="Pick the term for your IPTV subscription, not a contract" intro="Start with 3 months for $35 on one screen, or take 12 months and pay $5.75 a month. Every term has the same lineup, and an [IPTV free trial](/free-trial/) is there if you want to test first." />
         <PricingCards idPrefix="hp" />
       </Section>
 
@@ -84,15 +84,15 @@ export default function Home() {
       </Section>
 
       <Section alt>
-        <SectionHead kicker="On the telly tonight" title="40,000+ channels, grouped so you find yours" intro="Sport, films, news, children and shows from many countries, with 200,000+ films and series on demand. The [channels page](/channels/) shows the groups and how to find your ten favourites quickly." />
+        <SectionHead kicker="On the telly tonight" title="40,000+ channels, grouped so you find yours" intro="Sport, films, news, children and shows from many countries, with 200,000+ films and series on demand, all in one IPTV subscription. The [IPTV channel groups](/channels/) show how to find your ten favourites quickly." />
         <TileStrip />
       </Section>
 
       <Section>
-        <SectionHead title="Three things you need at home" intro="That is the whole shopping list. The [home audit](/blog/what-do-i-need-to-watch-iptv/) checks them in five minutes." />
+        <SectionHead title="Three things you need at home" intro="That is the whole shopping list. See [what you need to watch IPTV](/blog/what-do-i-need-to-watch-iptv/) for a five-minute check of all three." />
         <Cards cols={3} items={[
           { icon: 'globe', title: 'An internet line that holds in the evening', body: 'About 8 Mbps per HD screen is a common planning figure. Measure yours between 7 and 10 pm.' },
-          { icon: 'tv', title: 'A device that runs an app', body: 'Telly, stick, box, phone or computer. See which one suits on the [devices page](/devices/).' },
+          { icon: 'tv', title: 'A device that runs an app', body: 'Telly, stick, box, phone or computer. See which one suits among the [supported IPTV devices](/devices/).' },
           { icon: 'note', title: 'Your login from us', body: 'Three fields or one link, sent on WhatsApp. [Ask for it](wa:trial) with your device in the message.' },
         ]} />
       </Section>
@@ -113,10 +113,10 @@ export default function Home() {
       <Section narrow>
         <h2>Quick answers</h2>
         <Faq items={faq} />
-        <p>{rich('More on the [FAQ page](/faq/), or [message us](wa:general) with your own.')}</p>
+        <p>{rich('More on the [IPTV FAQ page](/faq/), or [message us](wa:general) with your own.')}</p>
       </Section>
 
-      <CtaBand title="Set it up on my TV" text="Tell us the device under your telly. We send the login and the steps." waText={wa.trial} waLabel="Ask us on WhatsApp" href="/setup/" hrefLabel="pick your device" />
+      <CtaBand title="Set it up on my TV" text="Tell us the device under your telly. We send the login and the steps that start your IPTV subscription." waText={wa.trial} waLabel="Ask us on WhatsApp" href="/setup/" hrefLabel="pick your device" />
     </>
   );
 }

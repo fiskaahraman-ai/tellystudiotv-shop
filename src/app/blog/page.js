@@ -21,6 +21,8 @@ export default function BlogIndex() {
         lead="Three practical IPTV guides, arranged in the order a switch usually happens: leave the contract, check the house, lose the box. Each guide includes a worksheet table for your own figures."
       />
       <Section>
+        <h2>Three IPTV guides, in the order a switch happens</h2>
+        <p>Read the IPTV guides in order, or jump to the one that matches your week.</p>
         <div className="tt-post-list">
           {posts.map((p) => (
             <article key={p.slug} className="tt-card">
@@ -36,7 +38,7 @@ export default function BlogIndex() {
           ))}
         </div>
       </Section>
-      <CtaBand title="A question the guides miss?" text="Ask us on WhatsApp, or go straight to the steps for your device." waText="Hello TellyStudio, I have a question: " waLabel="Ask the support team" href="/setup/" hrefLabel="open the setup hub" />
+      <CtaBand title="A question the guides miss?" text="Ask us on WhatsApp, or go from these IPTV guides straight to the steps for your device." waText="Hello TellyStudio, I have a question: " waLabel="Ask the support team" href="/setup/" hrefLabel="open the setup hub" />
     </>
   );
 }

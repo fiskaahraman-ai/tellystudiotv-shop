@@ -47,3 +47,9 @@
 - src/lib/rich.jsx now renders [label](https://...) as an external link (new tab, rel noopener noreferrer).
 - src/lib/seo.js webpage() takes an optional `modified`; the blog page passes the post's `updated`, so the WebPage node and BlogPosting agree with the sitemap lastmod (sitemap-check needed it).
 - Words licence/licensing are blocked by seo-review, so the UK TV licence rule could not be added to the home-requirements post.
+
+## Dec 21 2026 focus keyword fix
+- Titles now follow MARKETING-DNA §6: keyword + no-contract or own-kit hook, then " — TellyStudio" (em dash, brand last). All 26 indexable titles rewritten; flagged metas and the support H1 rewritten. Before/after in BEFORE-AFTER.md; candidates in snippets.md.
+- Focus keywords unchanged. Added per page: an H2 with the keyword, a closing-section use, a keyword in the hero alt (home), exact keyword in the first 100 words (guides, posts), and 2+ contextual anchors with the keyword or a variant (recorded in internal-links.md).
+- Guide template now has per-guide `label`, `walk` and `end` fields (src/data/guides.js) so each of the ten guides has its own H2 and closing sentence.
+- `updated` set to 2026-12-21 on every changed page, guide and post.

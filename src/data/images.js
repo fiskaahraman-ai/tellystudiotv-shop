@@ -13,7 +13,7 @@ export const images = [
 ];
 
 export const imageAlt = {
-  room: 'A man in a check shirt relaxes on a beige sofa and points his remote at the telly',
+  room: 'A man in a check shirt on a beige sofa points his remote at the telly, ready to watch his IPTV subscription',
   'tile-hall': 'Rows of empty red seats in a dark cinema hall',
   'tile-pitch': 'A floodlit football pitch at dusk with players training',
   'tile-lake': 'A mountain lake at dawn with the sky reflected in the water',

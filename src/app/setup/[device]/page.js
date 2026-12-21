@@ -45,7 +45,8 @@ export default async function GuidePage({ params }) {
         <Checklist items={g.need} />
       </Section>
       <Section alt narrow>
-        <h2>The full steps, with the menu names</h2>
+        <h2>{g.label}: the full steps, with the menu names</h2>
+        <p>{g.walk}</p>
         <Steps items={g.steps} />
       </Section>
       <Section narrow>
@@ -54,6 +55,7 @@ export default async function GuidePage({ params }) {
         <Table head={['What you see', 'Usual cause', 'What to do']} rows={g.fails} caption={`Fixes for ${g.device}`} />
         <h2>Where to go next</h2>
         <p>{rich(g.related)}</p>
+        <p>{g.end}</p>
       </Section>
       <CtaBand
         title={`Stuck on ${g.device}?`}

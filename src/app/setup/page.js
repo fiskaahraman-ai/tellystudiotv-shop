@@ -32,7 +32,7 @@ export default function SetupHub() {
         <Wizard full idPrefix="hub" />
       </Section>
       <Section alt>
-        <SectionHead title="All ten setup guides" intro="Every guide names the menus, lists what to have ready and ends with a table of fixes." />
+        <SectionHead title="All ten IPTV setup guides" intro="Every IPTV setup guide names the menus, lists what to have ready and ends with a table of fixes." />
         <div className="tt-guide-grid">
           {guides.map((g) => {
             const Icon = deviceIcon[g.key];
@@ -51,13 +51,13 @@ export default function SetupHub() {
         <h2>Before you start any guide</h2>
         <Checklist items={[
           'Your login from us: three fields or one link. Not received it? [Ask on WhatsApp](wa:trial).',
-          'A connection that holds in the evening. The [home audit](/blog/what-do-i-need-to-watch-iptv/) takes five minutes.',
+          'A connection that holds in the evening. Check [what you need to watch IPTV](/blog/what-do-i-need-to-watch-iptv/) in five minutes.',
           'The device switched on, on your network, with a little free storage.',
           'A phone close by, to copy the login from and to message us if a step fails.',
         ]} />
-        <p>{rich('Not sure your telly can take an app at all? The [devices page](/devices/) lists what works, and the [blog](/blog/) explains how to [drop the set-top box](/blog/iptv-without-a-set-top-box/).')}</p>
+        <p>{rich('Not sure your telly can take an app at all? The [IPTV devices](/devices/) page lists what works, and the [blog](/blog/) explains [IPTV without the set-top box](/blog/iptv-without-a-set-top-box/).')}</p>
       </Section>
-      <CtaBand title="Name the device, we name the steps" text="If yours is not on the list, tell us the make and model and we will say what to do." waText="Hello TellyStudio, my device is not on the list. Make and model: " waLabel="Ask about my device" href="/pricing/" hrefLabel="see the prices" />
+      <CtaBand title="Name the device, we name the steps" text="If yours is not on the list, tell us the make and model and we will say how the IPTV setup goes on it." waText="Hello TellyStudio, my device is not on the list. Make and model: " waLabel="Ask about my device" href="/pricing/" hrefLabel="see the prices" />
     </>
   );
 }

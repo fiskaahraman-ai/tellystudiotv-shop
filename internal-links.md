@@ -33,3 +33,18 @@ Hub and spoke: home -> prices / setup hub / channels / blog; setup hub -> ten gu
 | /blog/how-to-leave-a-tv-contract/ (new H3) | end-of-contract notifications page | ofcom.org.uk (external, official, new tab, rel noopener noreferrer) |
 | /blog/how-to-leave-a-tv-contract/ (new H3) | Citizens Advice cancelling guide | citizensadvice.org.uk (external, official) |
 No new internal links (the new section sits between existing links to /free-trial/ and /setup/).
+
+## Dec 21 2026 keyword-anchor additions (source | anchor | target)
+- home faq | IPTV price list | /pricing/ ; faq | IPTV prices | /pricing/ ; free-trial | IPTV price list | /pricing/
+- free-trial | IPTV channels | /channels/ ; home | IPTV channel groups | /channels/ ; faq | IPTV channel lineup | /channels/
+- pricing | IPTV features | /features/ ; channels | IPTV feature details | /features/ ; free-trial | IPTV features page | /features/
+- setup hub | IPTV devices | /devices/ ; home | IPTV device list, supported IPTV devices | /devices/
+- home | full IPTV setup hub | /setup/ ; faq | IPTV setup hub | /setup/ ; free-trial, support | IPTV setup steps, IPTV setup guide | /setup/
+- home | IPTV free trial | /free-trial/ ; pricing | free IPTV trial | /free-trial/ ; faq | IPTV free trial page | /free-trial/
+- home | IPTV not working | /support/ ; contact | IPTV is still not working | /support/
+- home | IPTV FAQ page | /faq/ ; pricing | IPTV FAQ | /faq/
+- about | IPTV subscription | / ; pricing | no-contract IPTV subscription | /
+- devices table | <Device> IPTV steps (ten guides) | /setup/iptv-on-<key>/
+- home, setup hub, channels | what you need to watch IPTV (at home) | /blog/what-do-i-need-to-watch-iptv/
+- devices | IPTV without a set-top box ; setup hub | IPTV without the set-top box | /blog/iptv-without-a-set-top-box/
+- set-top-box post | guide to leaving a TV contract | /blog/how-to-leave-a-tv-contract/

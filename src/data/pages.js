@@ -3,13 +3,13 @@
 const home = { label: 'Home', href: '/' };
 
 export const faqItems = [
-  { q: 'Is there a contract?', a: 'No. You pick a fixed term of 3, 6 or 12 months and pay for that term. There is no 18 or 24 month agreement, no engineer visit and no box to send back. The [prices page](/pricing/) shows every term side by side.' },
+  { q: 'Is there a contract?', a: 'No. You pick a fixed term of 3, 6 or 12 months and pay for that term. There is no 18 or 24 month agreement, no engineer visit and no box to send back. The [IPTV prices](/pricing/) show every term side by side.' },
   { q: 'Do I need to buy a new box or a new telly?', a: 'Usually not. If your telly, stick, box, phone or computer can run a player app, it can run the service. The [devices page](/devices/) lists what the guides cover.' },
-  { q: 'How long does setup take?', a: 'Allow about 5 minutes on a phone or computer and 10 to 15 minutes on a telly, stick or box. The wizard on the [setup hub](/setup/) gives the time for each device before you start.' },
+  { q: 'How long does setup take?', a: 'Allow about 5 minutes on a phone or computer and 10 to 15 minutes on a telly, stick or box. The wizard on the [IPTV setup hub](/setup/) gives the time for each device before you start.' },
   { q: 'How many screens does one plan cover?', a: 'The number you choose when you order: 1, 2 or 3 screens playing at the same time. Count the screens that play together, not the number of devices you own. Reselling to your own clients is a separate scheme: see the [reseller packs](/reseller/).' },
-  { q: 'Can I try it before I pay?', a: 'Yes. Ask on WhatsApp for a free trial, say which device you have and test it on your own telly. The [free trial page](/free-trial/) has a short checklist for the test.' },
+  { q: 'Can I try it before I pay?', a: 'Yes. Ask on WhatsApp for a free trial, say which device you have and test it on your own telly. The [IPTV free trial page](/free-trial/) has a short checklist for the test.' },
   { q: 'What if it does not work on my set?', a: 'Send us the device model and the step you reached. If a technical fault stays unresolved, the 5-day refund window applies. The [refund policy](/refund-policy/) says exactly what counts as a fault.' },
-  { q: 'Which channels and films are included?', a: 'All plans share one lineup: 40,000+ live channels from every region, and 200,000+ films and series to start whenever you like. Picture is 4K or Full HD where the channel supplies it. The [channels page](/channels/) shows the groups.' },
+  { q: 'Which channels and films are included?', a: 'All plans share one lineup: 40,000+ live channels from every region, and 200,000+ films and series to start whenever you like. Picture is 4K or Full HD where the channel supplies it. The [IPTV channel lineup](/channels/) shows the groups.' },
   { q: 'Is it written TellyStudio or TellyStudio TV?', a: 'The name is TellyStudio. Some people type Telly Studio with a space or add TV on the end, and you still land in the right place. The web address is tellystudiotv.shop.' },
   { q: 'Can you tell me what the law says where I live?', a: 'No, we cannot advise on that. IPTV is a way of delivering television over the internet, and the rules about content differ from country to country. Check the position where you live, and read our [terms of service](/terms/) for what we expect from customers.' },
 ];
@@ -23,8 +23,8 @@ export const pages = {
     sections: [
       {
         blocks: [
-          { t: 'h2', x: 'Six groups you will use most' },
-          { t: 'p', x: 'Every player shows the channels in groups. These are the six that most households end up living in. We name the kind of programme, not individual channels, because the lineup is large and changes.' },
+          { t: 'h2', x: 'Six groups of IPTV channels most homes use' },
+          { t: 'p', x: 'Every player shows IPTV channels in groups. These are the six that most households end up living in. We name the kind of programme, not individual channels, because the lineup is large and changes.' },
           {
             t: 'cards', cols: 3, items: [
               { icon: 'ball', title: 'Sport', body: 'Football and other live sport from many countries, with kick-off times in the TV guide.' },
@@ -55,13 +55,13 @@ export const pages = {
             ],
           },
           { t: 'h2', x: 'The on-demand library and the TV guide' },
-          { t: 'p', x: 'The 200,000+ on-demand titles sit in their own tab, apart from live channels. The TV guide (EPG) lines up what is on now and next. A guide that looks empty on day one is usually still downloading: see the [help page](/support/) for the quick fix.' },
-          { t: 'note', x: 'Picture quality follows the source. Where a channel is broadcast in 4K you get 4K, and Full HD or HD where it is not. The [features page](/features/) has the details.' },
-          { t: 'p', x: 'Streams that stall in the evening are covered by the [home audit](/blog/what-do-i-need-to-watch-iptv/), and the quickest way to see the groups yourself is a [free trial](/free-trial/).' },
+          { t: 'p', x: 'The 200,000+ on-demand titles sit in their own tab, apart from the live IPTV channels. The TV guide (EPG) lines up what is on now and next. A guide that looks empty on day one is usually still downloading: see the [help page](/support/) for the quick fix.' },
+          { t: 'note', x: 'Picture quality follows the source. Where a channel is broadcast in 4K you get 4K, and Full HD or HD where it is not. The [IPTV feature details](/features/) say more.' },
+          { t: 'p', x: 'Streams that stall in the evening are covered in [what you need to watch IPTV at home](/blog/what-do-i-need-to-watch-iptv/), and the quickest way to see the groups yourself is a [free IPTV trial](/free-trial/).' },
         ],
       },
     ],
-    cta: { title: 'See the lineup on your own telly', text: 'Ask for a free trial and look through the groups yourself before you pay anything.', waText: 'Hello TellyStudio, I would like to see the channel groups on a free trial. My device is: ', waLabel: 'Start a free trial', href: '/pricing/', hrefLabel: 'see the prices' },
+    cta: { title: 'See the lineup on your own telly', text: 'Ask for a free trial and look through the IPTV channels yourself before you pay anything.', waText: 'Hello TellyStudio, I would like to see the channel groups on a free trial. My device is: ', waLabel: 'Start a free trial', href: '/pricing/', hrefLabel: 'see the prices' },
   },
 
   features: {
@@ -73,7 +73,8 @@ export const pages = {
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'What is included, and what it means' },
+          { t: 'h2', x: 'Which IPTV features come with every plan' },
+          { t: 'p', x: 'Each of these IPTV features is the same on the 3, 6 and 12 month terms, and the table says where you will notice it.' },
           {
             t: 'table', caption: 'Included in every plan', head: ['Feature', 'In plain words', 'Where you notice it'],
             rows: [
@@ -105,13 +106,13 @@ export const pages = {
               ['Best on', 'Firestick, Android TV, phones, Apple TV', 'Samsung and LG sets, VLC on a computer'],
             ],
           },
-          { t: 'p', x: 'MAG boxes are the exception: they use a portal address tied to the box. The [MAG box guide](/setup/iptv-on-mag-box/) shows how.' },
+          { t: 'p', x: 'MAG boxes are the exception: they use a portal address tied to the box, so you send us the box\'s MAC address and we send the address back. The [MAG box guide](/setup/iptv-on-mag-box/) shows how. Apple TV and phones usually take Xtream Codes, because three short fields are easier to type with a phone keyboard than one long link.' },
           { t: 'h2', x: 'What is not on the list' },
-          { t: 'p', x: 'No lock-in is on the list because there is none, and neither is a free box because you do not need one. The value is the service on a device you own.' },
+          { t: 'p', x: 'No lock-in appears among the IPTV features because there is none, and neither does a free box, because you do not need one. The value is the service on a device you own.' },
         ],
       },
     ],
-    cta: { title: 'Want to see it working first?', text: 'Every feature above can be tested on a free trial, on your own device.', waText: 'Hello TellyStudio, I would like a free trial to check the features. My device is: ', waLabel: 'Ask for a free trial', href: '/pricing/', hrefLabel: 'compare the plans' },
+    cta: { title: 'Want to see it working first?', text: 'Every one of these IPTV features can be tested on a free trial, on your own device.', waText: 'Hello TellyStudio, I would like a free trial to check the features. My device is: ', waLabel: 'Ask for a free trial', href: '/pricing/', hrefLabel: 'compare the plans' },
   },
 
   devices: {
@@ -123,20 +124,21 @@ export const pages = {
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'Compatibility at a glance' },
+          { t: 'h2', x: 'Which IPTV devices work, at a glance' },
+          { t: 'p', x: 'Every one of these IPTV devices runs a player app, and the login type decides which app you pick.' },
           {
             t: 'table', caption: 'Devices, logins and setup time', head: ['Device', 'Login type', 'Usual time', 'Guide'],
             rows: [
-              ['Firestick and Fire TV', 'Xtream Codes or M3U', '15 minutes', '[Firestick steps](/setup/iptv-on-firestick/)'],
-              ['Android TV and Google TV', 'Xtream Codes or M3U', '10 minutes', '[Android TV steps](/setup/iptv-on-android-tv/)'],
-              ['Samsung Smart TV', 'M3U or Xtream, by player', '10 minutes', '[Samsung steps](/setup/iptv-on-samsung-tv/)'],
-              ['LG Smart TV (webOS)', 'M3U or Xtream, by player', '10 minutes', '[LG steps](/setup/iptv-on-lg-tv/)'],
-              ['Apple TV', 'Xtream Codes or M3U', '10 minutes', '[Apple TV steps](/setup/iptv-on-apple-tv/)'],
-              ['MAG box', 'Portal address for the box', '10 minutes', '[MAG steps](/setup/iptv-on-mag-box/)'],
-              ['iPhone and iPad', 'Xtream Codes or M3U', '5 minutes', '[iPhone steps](/setup/iptv-on-iphone/)'],
-              ['Android phone and tablet', 'Xtream Codes or M3U', '5 minutes', '[Android phone steps](/setup/iptv-on-android-phone/)'],
-              ['Windows PC', 'M3U in VLC, or Xtream', '5 minutes', '[Windows steps](/setup/iptv-on-windows-pc/)'],
-              ['Mac', 'M3U in VLC, or Xtream', '5 minutes', '[Mac steps](/setup/iptv-on-mac/)'],
+              ['Firestick and Fire TV', 'Xtream Codes or M3U', '15 minutes', '[Firestick IPTV steps](/setup/iptv-on-firestick/)'],
+              ['Android TV and Google TV', 'Xtream Codes or M3U', '10 minutes', '[Android TV IPTV steps](/setup/iptv-on-android-tv/)'],
+              ['Samsung Smart TV', 'M3U or Xtream, by player', '10 minutes', '[Samsung TV IPTV steps](/setup/iptv-on-samsung-tv/)'],
+              ['LG Smart TV (webOS)', 'M3U or Xtream, by player', '10 minutes', '[LG TV IPTV steps](/setup/iptv-on-lg-tv/)'],
+              ['Apple TV', 'Xtream Codes or M3U', '10 minutes', '[Apple TV IPTV steps](/setup/iptv-on-apple-tv/)'],
+              ['MAG box', 'Portal address for the box', '10 minutes', '[MAG box IPTV steps](/setup/iptv-on-mag-box/)'],
+              ['iPhone and iPad', 'Xtream Codes or M3U', '5 minutes', '[iPhone IPTV steps](/setup/iptv-on-iphone/)'],
+              ['Android phone and tablet', 'Xtream Codes or M3U', '5 minutes', '[Android phone IPTV steps](/setup/iptv-on-android-phone/)'],
+              ['Windows PC', 'M3U in VLC, or Xtream', '5 minutes', '[Windows PC IPTV steps](/setup/iptv-on-windows-pc/)'],
+              ['Mac', 'M3U in VLC, or Xtream', '5 minutes', '[Mac IPTV steps](/setup/iptv-on-mac/)'],
             ],
           },
         ],
@@ -146,13 +148,13 @@ export const pages = {
         narrow: true,
         blocks: [
           { t: 'h2', x: 'When your telly is too old' },
-          { t: 'p', x: 'Smart TV players depend on the model year and the maker\'s store. If your Samsung or LG set has no player in its store, the set is the limit, not the subscription. A Fire TV Stick or an Android TV box plugged into the HDMI port fixes it and keeps the telly you like. The [Firestick guide](/setup/iptv-on-firestick/) is the usual route, and the blog explains how to [drop the set-top box](/blog/iptv-without-a-set-top-box/) completely.' },
+          { t: 'p', x: 'Smart TV players depend on the model year and the maker\'s store. If your Samsung or LG set has no player in its store, the set is the limit, not the subscription. A Fire TV Stick or an Android TV box plugged into the HDMI port fixes it and keeps the telly you like, because both count among the IPTV devices that run a player app. The [Firestick guide](/setup/iptv-on-firestick/) is the usual route, and the blog explains [IPTV without a set-top box](/blog/iptv-without-a-set-top-box/) completely.' },
           { t: 'h2', x: 'Screens, not devices' },
-          { t: 'p', x: 'A plan covers 1, 2 or 3 screens playing at the same time. You can install on more devices than that, but only that many can play together. See the [plans for one to three screens](/pricing/) before you choose.' },
+          { t: 'p', x: 'A plan covers 1, 2 or 3 screens playing at the same time. You can install on more devices than that, but only that many can play together. See the [plans for one to three screens](/pricing/) before you choose. If you are unsure whether the screens in your house will ever play at the same moment, count the busiest evening of the week: two children on tablets and a film on the main telly is three screens, even though five devices are installed.' },
         ],
       },
     ],
-    cta: { title: 'Not sure about your model?', text: 'Send us the make and model of the telly or box and we will say which route to take.', waText: 'Hello TellyStudio, will it work on this device? Make and model: ', waLabel: 'Check my device', href: '/setup/', hrefLabel: 'open the setup hub' },
+    cta: { title: 'Not sure about your model?', text: 'Send us the make and model and we will say whether it is one of the IPTV devices that work, and which route to take.', waText: 'Hello TellyStudio, will it work on this device? Make and model: ', waLabel: 'Check my device', href: '/setup/', hrefLabel: 'open the setup hub' },
   },
 
   'free-trial': {
@@ -164,12 +166,12 @@ export const pages = {
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'How to ask for the trial' },
+          { t: 'h2', x: 'How to ask for your IPTV free trial' },
           { t: 'ol', items: [
             'Press the WhatsApp button and say which device you will use. The message is already written for you.',
-            'We send a trial login. Follow the [setup steps](/setup/) for that device.',
+            'We send a trial login. Follow the [IPTV setup steps](/setup/) for that device.',
             'Run the five checks below on an ordinary evening.',
-            'Decide. If you like it, pick a term on the [prices page](/pricing/).',
+            'Decide. If you like it, pick a term on the [IPTV price list](/pricing/).',
           ] },
           { t: 'h2', x: 'Five checks that tell you something' },
           { t: 'check', items: [
@@ -188,13 +190,13 @@ export const pages = {
           { t: 'h2', x: 'If you are leaving a contract' },
           { t: 'p', x: 'Do not cancel yet. Test for a few evenings while your old package is still running, then check your notice period and any early exit charge. The blog post on [how to leave a TV contract](/blog/how-to-leave-a-tv-contract/) walks through the order of things.' },
           { t: 'h2', x: 'What to look at during the trial' },
-          { t: 'p', x: 'Open the groups on the [channels page](/channels/) in the player and look for your ten favourites. The [features page](/features/) explains the guide and the two login types you will meet.' },
+          { t: 'p', x: 'During your IPTV free trial, open the groups of [IPTV channels](/channels/) in the player and look for your ten favourites. The [IPTV features page](/features/) explains the guide and the two login types you will meet.' },
           { t: 'h2', x: 'What the trial does not do' },
           { t: 'p', x: 'A trial shows you the service on your equipment. It cannot make a very old telly run a new player. If a step fails, tell us where and see the [help page](/support/) first.' },
         ],
       },
     ],
-    cta: { title: 'Ready to try it on your telly?', text: 'One message, with your device in it, and we will send the trial login.', waText: 'Hello TellyStudio, I would like a free trial on the telly I already own. The device is: ', waLabel: 'Ask for a free trial' },
+    cta: { title: 'Ready to try it on your telly?', text: 'One message with your device in it, and we will send the login for your IPTV free trial.', waText: 'Hello TellyStudio, I would like a free trial on the telly I already own. The device is: ', waLabel: 'Ask for a free trial' },
   },
 
   reseller: {
@@ -206,7 +208,7 @@ export const pages = {
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'Counting credits' },
+          { t: 'h2', x: 'IPTV reseller credits, counted' },
           { t: 'p', x: 'A credit is one month on one connection. Multiply clients by months to see what you would use. The figures below are plain arithmetic, not promises about what you will sell.' },
           {
             t: 'table', caption: 'Credits needed for some example client lists', head: ['Clients', 'Months each', 'Credits used'],
@@ -226,8 +228,8 @@ export const pages = {
         narrow: true,
         blocks: [
           { t: 'h2', x: 'Why your clients need the guides' },
-          { t: 'p', x: 'Most reseller support requests are setup questions. Our [device guides](/setup/) name every menu, so you can point a client at a page instead of explaining the same steps by message.' },
-          { t: 'p', x: 'Ask for the pack list on WhatsApp and we will answer with the credits, the prices and how handover works. For plain retail prices, see the [price list](/pricing/).' },
+          { t: 'p', x: 'Most IPTV reseller support requests are setup questions. Our [device guides](/setup/) name every menu, so you can point a client at a page instead of explaining the same steps by message.' },
+          { t: 'p', x: 'Ask for the pack list on WhatsApp and we will answer with the credits, the prices and how handover works. For plain retail prices, see the [price list](/pricing/). If you are weighing up an IPTV reseller scheme, test the service yourself first.' },
         ],
       },
     ],
@@ -237,13 +239,13 @@ export const pages = {
   support: {
     meta: 'support',
     crumbs: [home, { label: 'Help', href: '/support/' }],
-    h1: 'IPTV not working? Find your symptom, then the fix',
-    lead: 'When IPTV is not working, the cause is nearly always one of a short list, and most fixes take a minute. Find what you see in the table, try the fix, and if it still fails send us the device and the step. Help is on WhatsApp around the clock.',
+    h1: 'IPTV not working? Start with what you can see on the telly',
+    lead: 'IPTV not working nearly always comes down to one cause from a short list, and most fixes take a minute. Find what you see in the table, try the fix, and if it still fails send us the device and the step. Help is on WhatsApp, 24/7.',
     sections: [
       {
         narrow: true,
         blocks: [
-          { t: 'h2', x: 'Symptom, cause and fix' },
+          { t: 'h2', x: 'IPTV not working: symptom, cause and fix' },
           {
             t: 'table', caption: 'Common faults', head: ['What you see', 'Most likely cause', 'What to do'],
             rows: [
@@ -265,19 +267,20 @@ export const pages = {
         narrow: true,
         blocks: [
           { t: 'h2', x: 'What to send us' },
+          { t: 'p', x: 'A message that says only "IPTV not working" makes us ask questions first. Send these details instead and we can usually answer straight away.' },
           { t: 'check', items: [
             'The device and model, for example Fire TV Stick 4K or Samsung 2022',
             'The player app you are using',
-            'The step you reached in the [setup guide](/setup/)',
+            'The step you reached in the [IPTV setup guide](/setup/)',
             'What you see on screen, ideally as a photo of the telly',
             'The time it happened, and whether it was the evening peak',
           ] },
           { t: 'h2', x: 'When a refund applies' },
-          { t: 'p', x: 'If a technical fault stays unresolved after we have worked through it with you, the 5-day refund window applies. The [refund policy](/refund-policy/) lists what counts as a technical fault and what does not.' },
+          { t: 'p', x: 'If IPTV not working turns out to be a technical fault that stays unresolved after we have worked through it with you, the 5-day refund window applies. The [refund policy](/refund-policy/) lists what counts as a technical fault and what does not.' },
         ],
       },
     ],
-    cta: { title: 'Still stuck?', text: 'Send us the device and the step. A person answers, at any hour.', waText: 'Hello TellyStudio, I am stuck on a setup step. The device is: ', waLabel: 'Get help on WhatsApp', href: '/contact/', hrefLabel: 'other ways to reach us' },
+    cta: { title: 'Still stuck?', text: 'If IPTV is still not working, send us the device and the step. A person answers, at any hour.', waText: 'Hello TellyStudio, I am stuck on a setup step. The device is: ', waLabel: 'Get help on WhatsApp', href: '/contact/', hrefLabel: 'other ways to reach us' },
   },
 
   faq: {
@@ -286,8 +289,8 @@ export const pages = {
     crumbs: [home, { label: 'Questions', href: '/faq/' }],
     h1: 'IPTV FAQ for people leaving a contract',
     lead: 'This IPTV FAQ covers what people ask before they leave a TV contract: whether there is one, which devices work, how many screens a plan covers and how a trial or a refund works. If your question is missing, WhatsApp is the quickest way to get an answer.',
-    sections: [{ narrow: true, blocks: [{ t: 'h2', x: 'The questions we hear most' }, { t: 'faq', items: faqItems }] }],
-    cta: { title: 'A question that is not here?', text: 'Ask it on WhatsApp. Most answers take a minute.', waText: 'Hello TellyStudio, I have a question before I order: ', waLabel: 'Ask your question', href: '/pricing/', hrefLabel: 'see the prices' },
+    sections: [{ narrow: true, blocks: [{ t: 'h2', x: 'Our IPTV FAQ: the questions we hear most' }, { t: 'p', x: 'This IPTV FAQ starts with contracts and boxes, then covers setup time, screens, trials, refunds and the lineup.' }, { t: 'faq', items: faqItems }] }],
+    cta: { title: 'A question that is not here?', text: 'If this IPTV FAQ misses it, ask on WhatsApp. Most answers take a minute.', waText: 'Hello TellyStudio, I have a question before I order: ', waLabel: 'Ask your question', href: '/pricing/', hrefLabel: 'see the prices' },
   },
 
   about: {
@@ -300,7 +303,7 @@ export const pages = {
         narrow: true,
         blocks: [
           { t: 'h2', x: 'What we sell' },
-          { t: 'p', x: 'One thing: access to 40,000+ live channels and 200,000+ films and series, in 4K and Full HD where the source allows, for 1, 2 or 3 screens at once. You watch through a player app on your own device. Plans and fixed terms are on the [price list](/pricing/).' },
+          { t: 'p', x: 'One thing: an [IPTV subscription](/) with access to 40,000+ live channels and 200,000+ films and series, in 4K and Full HD where the source allows, for 1, 2 or 3 screens at once. You watch through a player app on your own device. Plans and fixed terms are on the [IPTV price list](/pricing/).' },
           { t: 'h2', x: 'What we do not do' },
           { t: 'ul', items: [
             'We do not tie you to a long contract or send an engineer to your house.',
@@ -333,7 +336,7 @@ export const pages = {
             { icon: 'note', title: 'I am leaving a contract', body: '[Tell us your device](wa:switching) and we will help you test before you cancel anything.' },
           ] },
           { t: 'h2', x: 'Before you write' },
-          { t: 'p', x: 'The [help page](/support/) fixes most faults in a minute, and the [FAQ](/faq/) answers the billing questions. Selling to your own clients? Read about the [reseller credit packs](/reseller/). Our [privacy policy](/privacy-policy/) says what we keep from your messages. We never show a phone number on this site, so the buttons are the way in.' },
+          { t: 'p', x: 'If [IPTV is still not working](/support/), the fix table solves most faults in a minute, and the [FAQ](/faq/) answers the billing questions. Selling to your own clients? Read about the [reseller credit packs](/reseller/). Our [privacy policy](/privacy-policy/) says what we keep from your messages. We never show a phone number on this site, so the buttons are the way in.' },
         ],
       },
     ],

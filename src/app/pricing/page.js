@@ -27,8 +27,8 @@ export default function PricingPage() {
         <PricingCards idPrefix="pp" />
       </Section>
       <Section alt narrow>
-        <h2>Every price in one table</h2>
-        <p>Two screens cost twice the single price minus 10%. Three screens cost three times the single price. The last column is the one-screen price spread over the term.</p>
+        <h2>Every IPTV price in one table</h2>
+        <p>These IPTV prices are in US dollars. Two screens cost twice the single price minus 10%. Three screens cost three times the single price. The last column is the one-screen price spread over the term.</p>
         <Table caption="Total prices in US dollars" head={['Term', '1 screen', '2 screens', '3 screens', 'Per month, 1 screen']} rows={rows} />
         <h2>Which term suits you?</h2>
         <Table
@@ -45,7 +45,7 @@ export default function PricingPage() {
         <h2>Included in every plan</h2>
         <Checklist items={included} />
         <h2>No contract, in plain words</h2>
-        <p>{rich('There is no 18 or 24 month agreement, no engineer and no box to send back. Not sure yet? Ask for a [free trial](/free-trial/) first, or read the [questions people ask](/faq/) about terms and refunds. A fault we cannot fix falls under the [refund policy](/refund-policy/). Every plan includes the [features](/features/) listed above.')}</p>
+        <p>{rich('The [no-contract IPTV subscription](/) here has no 18 or 24 month agreement, no engineer and no box to send back. Not sure yet? Ask for a [free IPTV trial](/free-trial/) first, or read the [IPTV FAQ](/faq/) on terms and refunds. A fault we cannot fix falls under the [refund policy](/refund-policy/). Every plan includes the [IPTV features](/features/) listed above, and the IPTV prices on this page are for the service only: there is no box to hire or send back.')}</p>
       </Section>
       <CtaBand title="Not sure which screen count?" text="Count the screens that play at the same time on a normal evening. Tell us and we will suggest one." waText="Hello TellyStudio, I am choosing a plan. At home we watch on this many screens at once: " waLabel="Ask which plan fits" href="/setup/" hrefLabel="check your device" />
     </>

@@ -2,7 +2,7 @@
 export const posts = [
   {
     slug: 'how-to-leave-a-tv-contract',
-    title: 'TellyStudio – How to Leave a TV Contract Without a Gap',
+    title: 'How to Leave a TV Contract Without a Gap — TellyStudio',
     h1: 'How to leave a TV contract without losing a single evening',
     description: 'TellyStudio on how to leave a TV contract in the right order: find the end date, price the exit, test a replacement while it runs, then give notice.',
     published: '2026-12-20',
@@ -10,11 +10,11 @@ export const posts = [
     keyword: 'how to leave a tv contract',
     cta: 'Follow the contract timeline',
     teaser: 'The order that matters: end date, exit cost, a test run on your own telly, then notice. With a week-by-week timeline.',
-    lead: 'To leave a TV contract cleanly, do four things in order: find the end date and the notice period, work out what leaving early would cost, test your replacement while the contract is still running, and only then give notice. Most people get stuck because they do the last step first and find a gap in their evenings.',
+    lead: 'How to leave a TV contract cleanly? Do four things in order: find the end date and the notice period, work out what leaving early would cost, test your replacement while the contract is still running, and only then give notice. Most people get stuck because they do the last step first and find a gap in their evenings.',
     blocks: [
-      { t: 'h2', x: 'The short version, then the detail' },
+      { t: 'h2', x: 'How to leave a TV contract: the short version' },
       { t: 'p', x: 'A TV contract is a promise to pay for a minimum number of months. Leaving is simple once you know three dates: when the minimum term ends, how much notice you must give, and when your equipment has to go back. Everything else is timing.' },
-      { t: 'p', x: 'This guide uses plain steps you can follow with your own paperwork in front of you. It is not advice on the law, and your own contract wording always wins over anything written here.' },
+      { t: 'p', x: 'This guide on how to leave a TV contract uses plain steps you can follow with your own paperwork in front of you. It is not advice on the law, and your own contract wording always wins over anything written here.' },
 
       { t: 'h2', x: 'Step 1: find the three dates' },
       { t: 'p', x: 'Look in the welcome email or letter you received when you signed up, then in the account page of your provider. You are searching for the words minimum term, contract end date and notice period.' },
@@ -88,22 +88,23 @@ export const posts = [
           { q: 'Is there a plan with no minimum term at all?', a: 'The shortest term we sell is 3 months, at $35 for one screen. After the term ends you are free to stop. See the [price list](/pricing/).' },
         ],
       },
+      { t: 'p', x: 'That is how to leave a TV contract without a gap: the dates first, a test run second and notice last.' },
     ],
   },
 
   {
     slug: 'what-do-i-need-to-watch-iptv',
-    title: 'TellyStudio – What Do I Need to Watch IPTV at Home?',
-    h1: 'What you need at home to watch IPTV, checked in five minutes',
+    title: 'What Do I Need to Watch IPTV? A Home Audit — TellyStudio',
+    h1: 'What do I need to watch IPTV at home? Check it in five minutes',
     description: 'TellyStudio answers what do I need to watch IPTV with a five-minute home audit: speed per screen, a device, a player app and a login, plus a planning table.',
     published: '2026-12-20',
-    updated: '2026-12-20',
+    updated: '2026-12-21',
     keyword: 'what do i need to watch iptv',
     cta: 'Run the home audit yourself',
     teaser: 'A five-minute audit of your line, your device and your Wi-Fi, with a speed-per-screen table to plan from.',
-    lead: 'To watch IPTV you need four things: an internet connection that is fast enough for the screens you will run, a device that can install a player app, the app itself and the login your provider sends. You do not need a dish, an aerial or an engineer. This audit shows how to check each one in about five minutes.',
+    lead: 'What do I need to watch IPTV? Four things: an internet connection that is fast enough for the screens you will run, a device that can install a player app, the app itself and the login your provider sends. You do not need a dish, an aerial or an engineer. This audit shows how to check each one in about five minutes.',
     blocks: [
-      { t: 'h2', x: 'The four things, in the order to check them' },
+      { t: 'h2', x: 'What do I need to watch IPTV? The four things, in order' },
       { t: 'p', x: 'Start with the internet, because it is the one thing you cannot fix with an app. Then check the device, then the app and the login. If all four are in place, setup is the easy part.' },
 
       { t: 'h2', x: '1. Your internet line' },
@@ -169,26 +170,28 @@ export const posts = [
       {
         t: 'faq', items: [
           { q: 'Do I need a VPN?', a: 'No. Nothing in the setup steps requires one.' },
+          { q: 'What do I need to watch IPTV on a second telly?', a: 'The same four things, and a plan that covers two screens at once. The [two-screen price](/pricing/) is on the prices page.' },
           { q: 'Will it work on a slow line?', a: 'It can, with a lower picture quality and fewer screens. Use the planning table to see what your line supports, and test on a trial in the evening.' },
           { q: 'Do I need to be at home?', a: 'The login works wherever your device has a good internet connection. Setup is done once on each device.' },
         ],
       },
+      { t: 'p', x: 'So, what do I need to watch IPTV? A line that holds in the evening, a device that runs an app, a player and a login.' },
     ],
   },
 
   {
     slug: 'iptv-without-a-set-top-box',
-    title: 'TellyStudio – IPTV Without a Set Top Box: 6 Ways',
+    title: 'IPTV Without a Set Top Box: Six Ways to Do It — TellyStudio',
     h1: 'IPTV without a set-top box: six ways to drop the extra box',
     description: 'TellyStudio on IPTV without a set top box: six devices that replace it, what each needs, and a table of what each does well and less well.',
     published: '2026-12-20',
-    updated: '2026-12-20',
+    updated: '2026-12-21',
     keyword: 'iptv without a set top box',
     cta: 'Compare the six options',
     teaser: 'Six devices that replace the provider box, compared by what they need and what they do less well.',
     lead: 'You can watch IPTV without a set top box by using something you already own: a smart telly app, a Fire TV Stick, an Android TV box, an Apple TV, a phone with a cast button or a computer. The box from your old contract was only a player, and the player is now an app. Here are six ways to do it, with what each needs and what each does less well.',
     blocks: [
-      { t: 'h2', x: 'Why the box is not needed' },
+      { t: 'h2', x: 'IPTV without a set top box: why the box is not needed' },
       { t: 'p', x: 'A set-top box does two jobs: it receives the signal and it shows the menus. With IPTV the signal arrives over your internet line, and the menus are an app. Any device that can run the app does the second job, which is why a stick the size of a lighter replaces a box the size of a book.' },
       { t: 'p', x: 'That is also the enemy of tidy living rooms: one box per telly, one remote per box, one cable per remote. Dropping it leaves a telly and its own remote.' },
 
@@ -207,7 +210,7 @@ export const posts = [
       { t: 'p', x: 'Each row links to a guide. The [Firestick guide](/setup/iptv-on-firestick/), the [Android TV guide](/setup/iptv-on-android-tv/), the [Samsung guide](/setup/iptv-on-samsung-tv/) and the [Apple TV guide](/setup/iptv-on-apple-tv/) cover the four telly routes step by step.' },
 
       { t: 'h2', x: 'How to choose' },
-      { t: 'p', x: 'Pick by the telly you have and by what annoys you today.' },
+      { t: 'p', x: 'Pick your route to IPTV without a set top box by the telly you have and by what annoys you today.' },
       { t: 'ul', items: [
         '**Telly under about four years old:** try the built-in store first. It costs nothing and takes ten minutes.',
         '**Older telly, or a store with no player:** buy a stick. It also makes the whole telly feel newer.',
@@ -217,7 +220,7 @@ export const posts = [
 
       { t: 'h2', x: 'What you give up when the box goes' },
       { t: 'p', x: 'Be honest with yourself about three things. First, any recording feature on the old box: whether a player can record depends on the player you choose, so check it on a trial. Second, the box remote may have controlled the telly volume, and the new remote may not. Third, the old box may have had a wired connection, so keep a cable if you can.' },
-      { t: 'p', x: 'None of these is hard to solve, but each is better found out before the old contract ends than after. The [switching guide](/blog/how-to-leave-a-tv-contract/) puts the order of events in a timeline.' },
+      { t: 'p', x: 'None of these is hard to solve, but each is better found out before the old contract ends than after. The [guide to leaving a TV contract](/blog/how-to-leave-a-tv-contract/) puts the order of events in a timeline.' },
 
       { t: 'h2', x: 'Setting up without the box, in three steps' },
       {
@@ -237,6 +240,7 @@ export const posts = [
           { q: 'Does it replace my aerial too?', a: 'The IPTV channels come over the internet. Whether you keep an aerial for anything else is your choice.' },
         ],
       },
+      { t: 'p', x: 'Dropping the box is the easy part: IPTV without a set top box is an app on a device you already own, set up in about ten minutes.' },
     ],
   },
 ];
