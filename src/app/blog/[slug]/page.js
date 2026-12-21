@@ -27,7 +27,7 @@ export default async function Post({ params }) {
   if (!p) notFound();
   const path = `/blog/${p.slug}/`;
   const crumbs = [{ label: 'Home', href: '/' }, { label: 'Blog', href: '/blog/' }, { label: 'Guide', href: path }];
-  const data = graph(organization(), website(), webpage({ path, title: p.title, description: p.description }), breadcrumb(crumbs), blogPosting(p, path));
+  const data = graph(organization(), website(), webpage({ path, title: p.title, description: p.description, modified: p.updated }), breadcrumb(crumbs), blogPosting(p, path));
   return (
     <>
       <JsonLd data={data} />

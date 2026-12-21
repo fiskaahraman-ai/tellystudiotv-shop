@@ -15,6 +15,8 @@ export function rich(text) {
     if (m[3]) out.push(<strong key={i++}>{m[3]}</strong>);
     else if (m[2].startsWith('wa:')) {
       out.push(<a key={i++} href={waLink(wa[m[2].slice(3)] || wa.general)} target="_blank" rel="noopener noreferrer">{m[1]}</a>);
+    } else if (m[2].startsWith('https://')) {
+      out.push(<a key={i++} href={m[2]} target="_blank" rel="noopener noreferrer">{m[1]}</a>);
     } else out.push(<Link key={i++} href={m[2]}>{m[1]}</Link>);
     last = m.index + m[0].length;
   }

@@ -41,3 +41,9 @@
 - Hero: Pexels 7155739 (bright daytime sofa, remote and tea), framed 4:3 card on the right, AVIF + WebP, preloaded; tiles strip uses six generic Pexels scenes, cobalt multiply grade, no posters or logos.
 - No images from C:\pr\websits or images\ were used; every image is a fresh Pexels download (IDs in assets/source names only; sources in hero-used.md).
 - Blog: how-to-leave-a-tv-contract, what-do-i-need-to-watch-iptv, iptv-without-a-set-top-box.
+
+## Dec 21 2026 changes
+- Blog gap pass (owner request): only /blog/how-to-leave-a-tv-contract/ got new content, a section "Three UK rules worth knowing before you ask" (Ofcom end-of-contract notice, Citizens Advice 14-day cooling-off, price rises and fee waivers), updated 2026-12-21. The other two posts had no addable gap (see competitor-gap.md).
+- src/lib/rich.jsx now renders [label](https://...) as an external link (new tab, rel noopener noreferrer).
+- src/lib/seo.js webpage() takes an optional `modified`; the blog page passes the post's `updated`, so the WebPage node and BlogPosting agree with the sitemap lastmod (sitemap-check needed it).
+- Words licence/licensing are blocked by seo-review, so the UK TV licence rule could not be added to the home-requirements post.

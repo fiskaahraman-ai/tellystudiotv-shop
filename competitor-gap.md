@@ -47,3 +47,30 @@ We take none of them word for word. Our pattern: brand, en dash, focus keyword, 
 1. How to leave a TV contract (no result explains the order of notice, exit price and testing).
 2. What do I need to watch IPTV (no result gives a per-screen speed sum and a five-minute audit).
 3. IPTV without a set-top box (no result compares the six box-free routes).
+
+## Blog gap pass, 2026-12-21 (owner asked: longer only where a real gap exists)
+Method: web searches in UK terms for each focus query, then the official pages were opened where they allowed it (Ofcom pages returned HTTP 403 to automated fetching, so the Ofcom rule is taken from Ofcom's own search-result text and cross-checked against Which? and Citizens Advice). Results for the IPTV queries were mostly template pages on unrelated domains and gitea/indiehackers posts: no usable facts there, nothing copied.
+
+### /blog/how-to-leave-a-tv-contract/ (focus: how to leave a tv contract)
+| Competitor / source URL | Point | Added |
+|---|---|---|
+| ofcom.org.uk/phones-and-broadband/service-quality/companies-must-tell-customers-about-their-best-deals/ (also Which? 2020 news) | Since 15 Feb 2020 pay-TV, phone and broadband providers must contact you 10-40 days before the minimum term ends, with end date, notice period and savings; a 30-day notice period can mean only 10 days of warning | yes |
+| citizensadvice.org.uk/consumer/phone-internet-downloads-or-tv/cancelling-a-phone-tv-internet-or-mobile-contract/ | 14-day cooling-off for online/phone sign-ups; no right when signed up in person (ask anyway) | yes |
+| same Citizens Advice page | Price rise: 30 days' notice and fee-free exit if terms allow no yearly rises; exceptions (told at the start, yearly rises in terms); ask the provider to waive a fee | yes |
+| same page | Slow-broadband fee-free exit (MGALS rules) | no: about broadband, not TV |
+| Ofcom / broadband guides | One Touch Switch | no: it covers switching broadband only and could not be verified for TV; not relevant to leaving a TV contract |
+| bestbroadbanddeals / choose.co.uk / moneysupermarket cancel pages | Provider-specific notice figures (Sky 14 days, Virgin 30 days) | no: third-party figures, may be out of date, change by provider |
+
+### /blog/what-do-i-need-to-watch-iptv/ (focus: what do i need to watch iptv)
+| Source URL | Point | Added |
+|---|---|---|
+| gov.uk/tv-licence/who-needs-one; which.co.uk/reviews/televisions/article/tv-licence-explained | UK rule for live TV and BBC iPlayer, fine up to 1,000 pounds | no: real gap, but the standing SEO rules (SEO-SPEC section 8 and seo-review) block the words licence/licensing anywhere on the page, including link URLs, so it cannot be published on this site. Left out. |
+| top results (gitea, indiehackers, template shop domains) | Internet speed per screen | no: nothing verifiable; our per-screen table and audit already go further |
+
+### /blog/iptv-without-a-set-top-box/ (focus: iptv without a set top box)
+| Source URL | Point | Added |
+|---|---|---|
+| indiehackers.com and pctechmag.com device-choice posts | Which player apps run on which stick; check app support per Fire TV model | no: app lists are vendor claims and change; our six-way table already covers the routes |
+| same results | TV licence note | no: see above |
+| same results | Warning about pre-loaded third-party sticks | no: promotional/third-party claim, not verifiable |
+No real gap: post left unchanged.

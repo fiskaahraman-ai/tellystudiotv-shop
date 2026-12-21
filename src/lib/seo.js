@@ -1,4 +1,4 @@
-import { site } from '@/config/site';
+﻿import { site } from '@/config/site';
 import { activePlans } from '@/config/pricing';
 
 export const slugOf = (path) => (path === '/' ? 'home' : path.replace(/^\/|\/$/g, '').replace(/\//g, '-'));
@@ -41,7 +41,7 @@ export const website = () => ({
   inLanguage: 'en-GB',
 });
 
-export const webpage = ({ path, title, description }, type = 'WebPage') => ({
+export const webpage = ({ path, title, description, modified }, type = 'WebPage') => ({
   '@type': type,
   '@id': `${site.url}${path}#webpage`,
   url: site.url + path,
@@ -49,7 +49,7 @@ export const webpage = ({ path, title, description }, type = 'WebPage') => ({
   description,
   isPartOf: { '@id': SITE_ID },
   inLanguage: 'en-GB',
-  dateModified: site.updated,
+  dateModified: modified || site.updated,
 });
 
 export const breadcrumb = (crumbs) => ({

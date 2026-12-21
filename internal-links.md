@@ -26,3 +26,10 @@ Hub and spoke: home -> prices / setup hub / channels / blog; setup hub -> ten gu
 | /blog/* | free trial, price list, device guides | money pages and guides |
 | /about/ | terms of service, DMCA page, contact page | /terms/, /dmca/, /contact/ |
 | /contact/ | privacy policy, FAQ, help page | /privacy-policy/, /faq/, /support/ |
+
+## Dec 21 2026 additions
+| Source | Anchor | Target |
+|---|---|---|
+| /blog/how-to-leave-a-tv-contract/ (new H3) | end-of-contract notifications page | ofcom.org.uk (external, official, new tab, rel noopener noreferrer) |
+| /blog/how-to-leave-a-tv-contract/ (new H3) | Citizens Advice cancelling guide | citizensadvice.org.uk (external, official) |
+No new internal links (the new section sits between existing links to /free-trial/ and /setup/).
