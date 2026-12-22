@@ -2,7 +2,7 @@
 import { Fragment, ViewTransition, startTransition, useState } from 'react';
 import { activePlans, screenOptions, fmt, perMonth, included } from '@/config/pricing';
 import { waLink } from '@/config/site';
-import { IconCheck, IconChat } from './Icons';
+import { IconCheck } from './Icons';
 
 // Switching the screen count re-keys the cards inside a React <ViewTransition>: prices cross-fade where the browser
 // supports view transitions and simply swap everywhere else.
@@ -51,7 +51,7 @@ export default function PricingCards({ idPrefix = 'plans', defaultScreens = 1 })
                   <li><IconCheck width={18} height={18} />{screens} {word(screens)} at once</li>
                   {included.map((t) => <li key={t}><IconCheck width={18} height={18} />{t}</li>)}
                 </ul>
-                <a className="tt-btn tt-btn--wa" href={waLink(msg)} target="_blank" rel="noopener noreferrer"><IconChat width={20} height={20} /> Order {p.months} months</a>
+                <a className={p.recommended ? 'tt-btn tt-btn--wa' : 'tt-btn tt-btn--line'} href={waLink(msg)} target="_blank" rel="noopener noreferrer" aria-label={`Get started with the ${p.months}-month plan`}>Get started</a>
               </article>
             );
           })}
